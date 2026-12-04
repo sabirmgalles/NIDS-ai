@@ -1,0 +1,23 @@
+prêt sur http://127.0.0.1:8420
+Task exception was never retrieved
+future: <Task finished name='Task-18' coro=<ws.<locals>.drain() done, defined at C:\Users\Sabir\Desktop\NIDS\nids\server.py:167> exception=WebSocketDisconnect(1001, '')>
+Traceback (most recent call last):
+  File "C:\Users\Sabir\Desktop\NIDS\nids\server.py", line 169, in drain
+    await websocket.receive_text()
+  File "C:\Users\Sabir\Desktop\NIDS\venv\Lib\site-packages\starlette\websockets.py", line 126, in receive_text
+    self._raise_on_disconnect(message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Sabir\Desktop\NIDS\venv\Lib\site-packages\starlette\websockets.py", line 120, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1001, '')
+Task exception was never retrieved
+future: <Task finished name='Task-43' coro=<ws.<locals>.drain() done, defined at C:\Users\Sabir\Desktop\NIDS\nids\server.py:167> exception=WebSocketDisconnect(1001, '')>
+Traceback (most recent call last):
+  File "C:\Users\Sabir\Desktop\NIDS\nids\server.py", line 169, in drain
+    await websocket.receive_text()
+  File "C:\Users\Sabir\Desktop\NIDS\venv\Lib\site-packages\starlette\websockets.py", line 126, in receive_text
+    self._raise_on_disconnect(message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Sabir\Desktop\NIDS\venv\Lib\site-packages\starlette\websockets.py", line 120, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1001, '')

@@ -1,0 +1,6 @@
+# entraînement (deep learning)
+-r requirements.txt
+torch>=2.2
+onnx>=1.16
+scikit-learn>=1.4
+# repli sans PyTorch : pip install skl2onnx  puis  python -m training.train --backend sklearn

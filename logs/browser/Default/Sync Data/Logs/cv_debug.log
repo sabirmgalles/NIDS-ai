@@ -1,0 +1,4 @@
+{"logTime": "1204/214338", "correlationVector":"","action":"Microsoft.Sync.State.UserActionableError.30Sec", "result":"Error:7"}
+{"logTime": "1204/214338", "correlationVector":"","action":"Microsoft.Sync.State.Sign.In.UserActionableError.30Sec", "result":"Error:7"}
+{"logTime": "1204/214408", "correlationVector":"","action":"Microsoft.Sync.State.UserActionableError.1Min", "result":"Error:7"}
+{"logTime": "1204/214408", "correlationVector":"","action":"Microsoft.Sync.State.Sign.In.UserActionableError.1Min", "result":"Error:7"}

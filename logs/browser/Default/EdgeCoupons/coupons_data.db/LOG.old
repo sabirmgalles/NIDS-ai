@@ -1,0 +1,5 @@
+2026/12/04-22:43:10.563 960 Creating DB C:\Users\Sabir\Desktop\NIDS\logs\browser\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/12/04-22:43:10.591 960 Reusing MANIFEST C:\Users\Sabir\Desktop\NIDS\logs\browser\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/12/04-22:43:10.927 21ec Level-0 table #5: started
+2026/12/04-22:43:10.929 21ec Level-0 table #5: 683273 bytes OK
+2026/12/04-22:43:10.932 21ec Delete type=0 #3

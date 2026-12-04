@@ -1,0 +1,161 @@
+[
+  {
+    "file": "01_mixte_1000.csv",
+    "title": "Mixte (1 000 flux)",
+    "description": "Échantillon aléatoire de KDDTest+ : trafic normal + toutes les familles d'attaques. Premier test idéal.",
+    "rows": 1000,
+    "size_kb": 135,
+    "labeled": true,
+    "expected": {
+      "accuracy": 0.785,
+      "detection_rate": 0.704,
+      "false_positive_rate": 0.038
+    },
+    "url": "/datasets/01_mixte_1000.csv"
+  },
+  {
+    "file": "02_normal_seulement_500.csv",
+    "title": "Trafic normal uniquement",
+    "description": "Aucune attaque. Sert à mesurer les FAUX POSITIFS (un bon modèle ne doit presque rien signaler).",
+    "rows": 500,
+    "size_kb": 67,
+    "labeled": true,
+    "expected": {
+      "accuracy": 0.958,
+      "false_positive_rate": 0.042
+    },
+    "url": "/datasets/02_normal_seulement_500.csv"
+  },
+  {
+    "file": "03_dos_500.csv",
+    "title": "Attaques DoS",
+    "description": "Déni de service (neptune, smurf, back…). Une partie des attaques du test n'existe pas à l'entraînement, donc tout n'est pas détecté.",
+    "rows": 500,
+    "size_kb": 69,
+    "labeled": true,
+    "expected": {
+      "accuracy": 0.722,
+      "detection_rate": 0.778
+    },
+    "url": "/datasets/03_dos_500.csv"
+  },
+  {
+    "file": "04_probe_500.csv",
+    "title": "Attaques Probe (scan)",
+    "description": "Balayage de ports / reconnaissance (satan, ipsweep, nmap…).",
+    "rows": 500,
+    "size_kb": 66,
+    "labeled": true,
+    "expected": {
+      "accuracy": 0.75,
+      "detection_rate": 0.816
+    },
+    "url": "/datasets/04_probe_500.csv"
+  },
+  {
+    "file": "05_r2l_500.csv",
+    "title": "Attaques R2L",
+    "description": "Accès distant illicite (guess_passwd, warezmaster…). Famille difficile : beaucoup sont manquées.",
+    "rows": 500,
+    "size_kb": 69,
+    "labeled": true,
+    "expected": {
+      "accuracy": 0.176,
+      "detection_rate": 0.252
+    },
+    "url": "/datasets/05_r2l_500.csv"
+  },
+  {
+    "file": "06_u2r_67.csv",
+    "title": "Attaques U2R (toutes)",
+    "description": "Élévation de privilèges. Très rare (67 flux dans tout KDDTest+) et très difficile.",
+    "rows": 67,
+    "size_kb": 10,
+    "labeled": true,
+    "expected": {
+      "accuracy": 0.269,
+      "detection_rate": 0.463
+    },
+    "url": "/datasets/06_u2r_67.csv"
+  },
+  {
+    "file": "07_sans_labels_avec_ip_300.csv",
+    "title": "Sans labels + adresses IP",
+    "description": "Aucune colonne label : le modèle prédit sans vérité terrain (pas de précision calculée). Contient src_ip.",
+    "rows": 300,
+    "size_kb": 42,
+    "labeled": false,
+    "expected": null,
+    "url": "/datasets/07_sans_labels_avec_ip_300.csv"
+  },
+  {
+    "file": "08_demo_blocage_ip.csv",
+    "title": "Démo blocage IP (IPS)",
+    "description": "60 attaques DoS venant de 203.0.113.77 + 40 flux normaux internes. Mode « Rejouer en live » : l'IP est bloquée (onglet Blocages).",
+    "rows": 100,
+    "size_kb": 15,
+    "labeled": true,
+    "expected": {
+      "accuracy": 1.0,
+      "detection_rate": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "url": "/datasets/08_demo_blocage_ip.csv"
+  },
+  {
+    "file": "09_difficile_test21_2000.csv",
+    "title": "Difficile (KDDTest-21)",
+    "description": "Sous-ensemble volontairement difficile de NSL-KDD : les scores y sont nettement plus bas, c'est normal.",
+    "rows": 2000,
+    "size_kb": 271,
+    "labeled": true,
+    "expected": {
+      "accuracy": 0.557,
+      "detection_rate": 0.575,
+      "false_positive_rate": 0.136
+    },
+    "url": "/datasets/09_difficile_test21_2000.csv"
+  },
+  {
+    "file": "10_KDDTest_complet_22544.csv",
+    "title": "KDDTest+ complet (22 544 flux)",
+    "description": "Le jeu de test officiel entier. Les chiffres doivent correspondre à ceux de la section « Modèle & évaluation ».",
+    "rows": 22544,
+    "size_kb": 3032,
+    "labeled": true,
+    "expected": {
+      "accuracy": 0.773,
+      "detection_rate": 0.684,
+      "false_positive_rate": 0.03
+    },
+    "url": "/datasets/10_KDDTest_complet_22544.csv"
+  },
+  {
+    "file": "11_train_echantillon_5000.csv",
+    "title": "Échantillon du jeu d'ENTRAÎNEMENT (5 000)",
+    "description": "Données déjà vues par le modèle : scores artificiellement élevés. À comparer avec 10 pour voir l'écart train/test.",
+    "rows": 5000,
+    "size_kb": 668,
+    "labeled": true,
+    "expected": {
+      "accuracy": 1.0,
+      "detection_rate": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "url": "/datasets/11_train_echantillon_5000.csv"
+  },
+  {
+    "file": "12_format_original_tab_300.txt",
+    "title": "Format NSL-KDD d'origine (TSV)",
+    "description": "Tabulations, sans en-tête, 43 colonnes (label + difficulty) : prouve que l'import accepte le format brut.",
+    "rows": 300,
+    "size_kb": 41,
+    "labeled": true,
+    "expected": {
+      "accuracy": 0.8,
+      "detection_rate": 0.729,
+      "false_positive_rate": 0.031
+    },
+    "url": "/datasets/12_format_original_tab_300.txt"
+  }
+]

@@ -1,0 +1,7 @@
+# runtime (backend temps réel + inférence)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+websockets>=12
+numpy>=1.26
+pandas>=2.0
+onnxruntime>=1.17
